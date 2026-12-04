@@ -180,16 +180,16 @@
     ]
   },
   {
-    "title": "[SSP] Galaxy",
+    "title": "[SSP] Galaxy 3D",
     "price": "0.60",
-    "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/wallpapers/[SSP]_Galaxy/[SSP]_Galaxy_1 (1).jpg",
+    "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/wallpapers/[SSP]_Galaxy/[SSP]_Galaxy_1.jpg",
     "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.ssp.themes.Galaxy3D.wallpaperpack",
     "screenshots": [
       "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/wallpapers/[SSP]_Galaxy/[SSP]_Galaxy_1 (1).jpg"
     ]
   },
   {
-    "title": "[SSP] Galaxy 3D",
+    "title": "[SSP] Galaxy 3D Video Wallpaper",
     "price": "0.80",
     "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/wallpapers/[SSP]_Galaxy_3D/[SSP]_Galaxy_3D_1.jpg",
     "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.ssp.themes.Galaxy3D.wallpapervideo",
@@ -234,7 +234,7 @@
     ]
   },
   {
-    "title": "[SSP] Premium Ruby",
+    "title": "[SSP] Premium Ruby Video Wallpaper",
     "price": "0.50",
     "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/wallpapers/[SSP]_Premium_Ruby/[SSP]_Premium_Ruby_1 (1).jpg",
     "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.SSPDesigns.theme.PremiumRuby.wallpapervideo",
@@ -243,7 +243,7 @@
     ]
   },
   {
-    "title": "[SSP] Brushed Gold",
+    "title": "[SSP] Brushed Gold Video Wallpaper",
     "price": "0.60",
     "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/wallpapers/[SSP]_Brushed_Gold/[SSP]_Brushed_Gold_1 (1).jpg",
     "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.ssp.themes.BrushedGold.wallpapervideo",
@@ -252,7 +252,7 @@
     ]
   },
   {
-    "title": "[SSP] Cyan Shade",
+    "title": "[SSP] Cyan Shade Video Wallpaper",
     "price": "0.80",
     "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/wallpapers/[SSP]_Cyan_Shade/[SSP]_Cyan_Shade_1 (1).jpg",
     "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.ssp.themes.CyanShade.wallpapervideo",
@@ -306,7 +306,7 @@
     ]
   },
   {
-    "title": "[SSP] Mystic White",
+    "title": "[SSP] Mystic White Video Wallpaper",
     "price": "0.50",
     "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/wallpapers/[SSP]_Mystic_White/[SSP]_Mystic_White_1 (1).jpg",
     "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.SSPDesigns.theme.MysticWhite.wallpapervideo",
@@ -360,7 +360,7 @@
     ]
   },
   {
-    "title": "[SSP] - Ruby N Gold",
+    "title": "[SSP] - Ruby N Gold Video Wallpaper",
     "price": "1.00",
     "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/wallpapers/[SSP]_-_Ruby_N_Gold/[SSP]_-_Ruby_N_Gold_1 (1).jpg",
     "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.ssp.themes.rubyngold.wallpapervideo",
@@ -657,7 +657,7 @@
     ]
   },
   {
-    "title": "[SSP] Deity Ganesh",
+    "title": "[SSP] Deity Ganesh Video Wallpaper",
     "price": "0.40",
     "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/wallpapers/[SSP]_Deity_Ganesh/[SSP]_Deity_Ganesh_1 (1).jpg",
     "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.SSPDesigns.wallpaper.DeityGanesh1.wallpaperpack",
