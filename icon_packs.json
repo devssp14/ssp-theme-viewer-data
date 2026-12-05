@@ -1,5 +1,29 @@
 [
   {
+    "title": "[SSP] Down Way",
+    "priceString": "$1.00",
+    "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Black_Velvet/[SSP]_Black_Velvet_1.jpg",
+    "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.ssp.themes.BlackVelvet.appiconpack",
+    "isNew": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Black_Velvet/[SSP]_Black_Velvet_1.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Black_Velvet/[SSP]_Black_Velvet_2.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Black_Velvet/[SSP]_Black_Velvet_3.jpg"
+    ]
+  },
+  {
+    "title": "[SSP] Down Way",
+    "priceString": "$1.20",
+    "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allicons/[SSP]_Down_Way/[SSP]_Down_Way_1.jpg",
+    "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.ssp.themes.DownWay.appiconpack",
+    "isNew": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allicons/[SSP]_Down_Way/[SSP]_Down_Way_1.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allicons/[SSP]_Down_Way/[SSP]_Down_Way_2.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allicons/[SSP]_Down_Way/[SSP]_Down_Way_3.jpg"
+    ]
+  },
+  {
     "title": "[SSP] Diffused Black",
     "priceString": "$1.00",
     "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allicons/[SSP]_Diffused_Black/[SSP]_Diffused_Black_1.jpg",
