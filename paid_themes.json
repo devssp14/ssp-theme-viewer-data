@@ -1,5 +1,39 @@
 [
   {
+    "title": "[SSP] Down Way",
+    "priceString": "$1.40",
+    "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Down_Way/[SSP]_Down_Way_1.jpg",
+    "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.ssp.themes.DownWay",
+    "isNew": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Down_Way/[SSP]_Down_Way_1.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Down_Way/[SSP]_Down_Way_2.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Down_Way/[SSP]_Down_Way_3.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Down_Way/[SSP]_Down_Way_4.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Down_Way/[SSP]_Down_Way_5.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Down_Way/[SSP]_Down_Way_6.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Down_Way/[SSP]_Down_Way_7.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Down_Way/[SSP]_Down_Way_8.jpg"
+    ]
+  },
+ {
+    "title": "[SSP] Black Velvet",
+    "priceString": "$1.30",
+    "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Black_Velvet/[SSP]_Black_Velvet_1.jpg",
+    "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.ssp.themes.BlackVelvet",
+    "isNew": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Black_Velvet/[SSP]_Black_Velvet_1.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Black_Velvet/[SSP]_Black_Velvet_2.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Black_Velvet/[SSP]_Black_Velvet_3.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Black_Velvet/[SSP]_Black_Velvet_4.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Black_Velvet/[SSP]_Black_Velvet_5.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Black_Velvet/[SSP]_Black_Velvet_6.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Black_Velvet/[SSP]_Black_Velvet_7.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Black_Velvet/[SSP]_Black_Velvet_8.jpg"
+    ]
+  },
+  {
     "title": "[SSP] Fluffy Green",
     "priceString": "$1.40",
     "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Fluffy_Green/[SSP]_Fluffy_Green_1.jpg",
