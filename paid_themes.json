@@ -1,5 +1,73 @@
 [
+   {
+    "title": "[SSP] Metallic Blue",
+    "priceString": "$1.40",
+    "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Blue/[SSP]_Metallic_Blue_1.jpg",
+    "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.ssp.themes.MetallicBlue",
+    "isNew": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Blue/[SSP]_Metallic_Blue_1.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Blue/[SSP]_Metallic_Blue_2.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Blue/[SSP]_Metallic_Blue_3.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Blue/[SSP]_Metallic_Blue_4.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Blue/[SSP]_Metallic_Blue_5.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Blue/[SSP]_Metallic_Blue_6.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Blue/[SSP]_Metallic_Blue_7.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Blue/[SSP]_Metallic_Blue_8.jpg"
+    ]
+  },
+   {
+    "title": "[SSP] Abstract Geometry",
+    "priceString": "$1.40",
+    "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Abstract_Geometry/[SSP]_Abstract_Geometry_1.jpg",
+    "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.ssp.themes.AbstractGeometry",
+    "isNew": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Abstract_Geometry/[SSP]_Abstract_Geometry_1.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Abstract_Geometry/[SSP]_Abstract_Geometry_2.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Abstract_Geometry/[SSP]_Abstract_Geometry_3.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Abstract_Geometry/[SSP]_Abstract_Geometry_4.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Abstract_Geometry/[SSP]_Abstract_Geometry_5.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Abstract_Geometry/[SSP]_Abstract_Geometry_6.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Abstract_Geometry/[SSP]_Abstract_Geometry_7.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Abstract_Geometry/[SSP]_Abstract_Geometry_8.jpg"
+    ]
+  },
+   {
+    "title": "[SSP] Ivory Lines",
+    "priceString": "$1.40",
+    "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Ivory_Lines/[SSP]_Ivory_Lines_1.jpg",
+    "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.SSPDESIGN.themes.IvoryLines",
+    "isNew": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Ivory_Lines/[SSP]_Ivory_Lines_1.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Ivory_Lines/[SSP]_Ivory_Lines_2.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Ivory_Lines/[SSP]_Ivory_Lines_3.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Ivory_Lines/[SSP]_Ivory_Lines_4.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Ivory_Lines/[SSP]_Ivory_Lines_5.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Ivory_Lines/[SSP]_Ivory_Lines_6.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Ivory_Lines/[SSP]_Ivory_Lines_7.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Ivory_Lines/[SSP]_Ivory_Lines_8.jpg"
+    ]
+  },
   {
+    "title": "[SSP] Metallic Steel",
+    "priceString": "$1.40",
+    "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Steel/[SSP]_Metallic_Steel_1.jpg",
+    "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.ssp.themes.MetallicSteel",
+    "isNew": true,
+    "screenshots": [
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Steel/[SSP]_Metallic_Steel_1.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Steel/[SSP]_Metallic_Steel_2.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Steel/[SSP]_Metallic_Steel_3.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Steel/[SSP]_Metallic_Steel_4.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Steel/[SSP]_Metallic_Steel_5.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Steel/[SSP]_Metallic_Steel_6.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Steel/[SSP]_Metallic_Steel_7.jpg",
+      "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Metallic_Steel/[SSP]_Metallic_Steel_8.jpg"
+    ]
+  },
+   {
     "title": "[SSP] Down Way",
     "priceString": "$1.40",
     "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Down_Way/[SSP]_Down_Way_1.jpg",
@@ -55,7 +123,6 @@
     "priceString": "$1.40",
     "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Red_White/[SSP]_Red_White_1.jpg",
     "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.ssp.themes.RedWhite",
-    "isNew": true,
     "screenshots": [
       "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Red_White/[SSP]_Red_White_1.jpg",
       "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Red_White/[SSP]_Red_White_2.jpg",
@@ -72,7 +139,6 @@
     "priceString": "$1.40",
     "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Peaceful_Night/[SSP]_Peaceful_Night_1.jpg",
     "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.SSPDesigns.theme.PeacefulNight",
-    "isNew": true,
     "screenshots": [
       "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Peaceful_Night/[SSP]_Peaceful_Night_1.jpg",
       "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Peaceful_Night/[SSP]_Peaceful_Night_2.jpg",
@@ -89,7 +155,6 @@
     "priceString": "$1.40",
     "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Perfect_Black/[SSP]_Perfect_Black_1.jpg",
     "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.ssp.themes.PerfectBlack",
-    "isNew": true,
     "screenshots": [
       "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Perfect_Black/[SSP]_Perfect_Black_1.jpg",
       "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Perfect_Black/[SSP]_Perfect_Black_2.jpg",
@@ -106,7 +171,6 @@
     "priceString": "$1.40",
     "imageUrl": "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Window_Light/[SSP]_Window_Light_1.jpg",
     "storeUrl": "https://apps.samsung.com/theme/ProductDetail.as?appId=com.ssp.themes.WindowLight",
-    "isNew": true,
     "screenshots": [
       "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Window_Light/[SSP]_Window_Light_1.jpg",
       "https://raw.githubusercontent.com/devssp14/ssp-theme-viewer-data/main/images/allthemes/[SSP]_Window_Light/[SSP]_Window_Light_2.jpg",
